@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+header{
+    position: sticky;
+    top: 0;
+}
+
+.head{
+     position: sticky;
+    top: 0;
+    display: inline;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style-type: none;
+    gap:1rem;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    column-gap: 0;
+    row-gap: 130px;
+    width: 100%;
+}
+
+.button-1{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.brand-name{
+    font-style: italic;
+    font-size: 17px;
+    padding-right: 130px;
+    padding-left: 0;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.site{
+    padding-right: 0px;
+}
+
+.personal-bio{
+    margin: 2rem;
+    padding: 24px 104px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.image-1{
+     
+            height: 100px;
+            width: 100px;
+            border: 2px solid white;
+            border-radius: 50%;
+            background-image: url("c:/Users/KWADWO_BOAMAH/Desktop/Anime Wallpapers/IMG-20250725-WA0018.jpg");
+            background-size: cover;
+            background-position: center;
+           
+           
+}
+
+.para-1{
+    font-size: 25px;
+    
+    justify-content: center;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.product-container{
+    margin: 2rem;
+    padding: 24px 140px;
+}
+
+.projects{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+img{
+    width: 230px;
+    height: 200px;
+   
+    border-radius: 10px;
+    
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.container img{
+    width: 200px;
+    height: 200px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+}
+
+
+
+
+button{
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 10px 16px;
+}
+
+.skills-list{
+    display: flex;
+    margin: 2rem;
+    padding: 24px 104px;
+}
+
+.skills-list div{
+    display: flex;
+    
+}
+
+.skills-list p{
+    font-size: medium;
+    text-decoration: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.skills-list img{
+    width: 30px;
+    height: 30px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .personal-bio{
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .personal-bio img{
+        border-radius: 100%;
+        width: 100px;
+        height: 100px;
+    }
+
+    .personal-bio p{
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .product-container{
+        
+        margin: 0rem;
+        padding: 1rem;
+        width: 100%;
+    }
+
+    .button-1{
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    
+}
+
+   
+
+    .container img{
+        width: 150px;
+        height: 150px;
+    }
+
+    .text{
+        
+        width: 50%;
+    }
+
+    .text p{
+        width: 100%;
+        font-size: 12px;
+        
+    }
+
+    .text button{
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    footer{
+        font-size: 12px;
+        padding: 1rem;
+    }
+
+    footer ul{
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer button{
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .button-1{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    padding: 5px 8px;
+    font-size: 12px;
+    }
+
+    .brand-name{
+        font-size: ;
+    }
+
+    .head{
+        font-size: 12px;
+    }
+
+    .skills-list{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .shape-p img{
+        width: 15px;
+        height: 15px;
+    }
+
+    .shape-p >  p{
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .personal-bio{
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .personal-bio img{
+        border-radius: 100%;
+        width: 100px;
+        height: 100px;
+    }
+
+    .personal-bio p{
+        width: 100%;
+        font-size: 8px;
+    }
+
+    .product-container{
+        
+        margin: 0rem;
+        padding: 1rem;
+        width: 100%;
+    }
+
+    .button-1{
+    background-color: black;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 8px;
+    white-space: nowrap;
+   
+    
+}
+
+.button-1 p{
+    font-size: 8px;
+}
+
+h3{
+    font-size: 12px;
+}
+
+.site{
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+   
+
+    .container img{
+        width: 100px;
+        height: 100px;
+    }
+
+    .text{
+        
+        width: 50%;
+    }
+
+    .text p{
+        width: 100%;
+        font-size: 12px;
+        
+    }
+
+    .text button{
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    footer{
+        font-size: 12px;
+        padding: 1rem;
+    }
+
+    footer ul{
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer button{
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .button-1{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    padding: 5px 8px;
+    font-size: 12px;
+    }
+
+    .brand-name{
+        font-size:8px ;
+    }
+
+    .head{
+        font-size: 12px;
+    }
+
+    .skills-list{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .shape-p img{
+        width: 15px;
+        height: 15px;
+    }
+
+    .shape-p >  p{
+        font-size: 12px;
+    }
+}

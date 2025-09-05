@@ -1,0 +1,298 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    
+}
+.begin{
+    
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style-type: none;
+    gap:1rem;
+    
+    border-radius: 10px;
+    
+
+
+}
+
+.button-1{
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    
+}
+
+.brand-name{
+    font-style: italic;
+    margin-left: 10px;
+    
+    
+    
+    font-weight: bold;
+}
+
+.site{
+    margin: 0px;
+}
+
+img{
+    width: 1300px;
+    height: 500px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    position: inherit;
+    padding: 20px;
+}
+
+    img{
+width: 80%;
+height: 80%;
+    }
+
+.para-2{
+    align-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skills-list{
+    display: flex;
+    gap: 1rem;
+    margin: 2rem;
+    padding: 24px 104px;
+}
+
+.skills-list div{
+    display: flex;
+    gap: 10px;
+}
+
+.skills-list img{
+    width: 30px;
+    height: 30px;
+}
+
+.skills-list p{
+    font-size: medium;
+    text-decoration: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1rem;
+
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+button{
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 10px 16px;
+    margin-right: 2rem;
+}
+
+.Project{
+    padding: 2rem;
+}
+
+.advise{
+    padding: 5rem;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    body{
+        overflow-x: hidden;
+    }
+    header{
+        font-size: 12px;
+        padding: 1rem;
+        background-color: #ffffff;
+    }
+
+    .begin{
+    
+    
+    
+    list-style-type: none;
+}
+
+.brand-name{
+    font-size: 12px;
+}
+
+
+    .button-1 button{
+        font-size: 12px;
+        border-radius: 10px;
+        padding: 5px 8px;
+    }
+
+    img{
+        width: 80%;
+        height: 80%;
+    }
+
+     .skills-list{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        margin: 0;
+        padding: 1rem;
+        gap: 0;
+    }
+
+    p{
+        font-size: 12px;
+    }
+
+    .skills-list div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        
+    }
+
+    .skills-list div img{
+        width: 20px;
+        height: 20px;
+    }
+
+    .skills-list div p{
+         font-size: 10px;
+         margin: 0;
+         padding: 0;
+    }
+
+     footer{
+        font-size: 12px;
+        padding: 1rem;
+    }
+
+    footer ul{
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer button{
+        font-size: 12px;
+        padding: 5px 8px;
+        margin-right: 3rem;
+    }
+
+}
+
+@media screen and (max-width: 320px) {
+
+    body{
+        overflow-x: hidden;
+    }
+    header{
+        font-size: 12px;
+        padding: 1rem;
+        background-color: #ffffff;
+    }
+
+    .begin{
+    
+    
+    
+    list-style-type: none;
+}
+
+
+.brand-name{
+    font-size: 12px;
+}
+
+
+    .button-1 button{
+        font-size: 12px;
+        border-radius: 10px;
+        padding: 5px 8px;
+    }
+
+    img{
+        width: 80%;
+        height: 80%;
+    }
+
+     .skills-list{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        margin: 0;
+        padding: 1rem;
+        gap: 0;
+    }
+
+    p{
+        font-size: 12px;
+    }
+
+    .skills-list div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        
+    }
+
+    .skills-list div img{
+        width: 20px;
+        height: 20px;
+    }
+
+    .skills-list div p{
+         font-size: 10px;
+         margin: 0;
+         padding: 0;
+    }
+
+     footer{
+        font-size: 12px;
+        padding: 1rem;
+    }
+
+    footer ul{
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer button{
+        font-size: 12px;
+        padding: 5px 8px;
+        margin-right: 3rem;
+    }
+}
